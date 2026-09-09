@@ -5,3 +5,4 @@
 * Make a css custom version of the dropdown for the different menus
 * Make a browser extension that directly refers to the site to remember your color choice!
 * Give Friend more intractability
+* Make the website thumbnail recolor with the website
